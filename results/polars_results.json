@@ -1,0 +1,77 @@
+{
+  "library": "Polars",
+  "timestamp": "2026-05-09T20:20:49.415624",
+  "operations": {
+    "load_data": {
+      "time_seconds": 0.6588,
+      "memory_mb": 40.62
+    },
+    "calculate_total_price": {
+      "time_seconds": 0.0134
+    },
+    "groupby_category": {
+      "time_seconds": 0.0292,
+      "result_sample": {
+        "category": [
+          "Clothing",
+          "Electronics",
+          "Books",
+          "Toys",
+          "Home"
+        ],
+        "total_price": [
+          143389493.8399997,
+          171444259.64000034,
+          85502975.84999979,
+          57501177.15000005,
+          114113891.23000005
+        ]
+      }
+    },
+    "top_10_customers": {
+      "time_seconds": 0.0715,
+      "result": {
+        "customer_id": [
+          2038,
+          11552,
+          15301,
+          13342,
+          4894,
+          10016,
+          4159,
+          14811,
+          16807,
+          10820
+        ],
+        "total_price": [
+          65985.96,
+          64057.020000000004,
+          63174.23,
+          62521.97,
+          62061.76,
+          61727.95,
+          61449.23,
+          61339.72,
+          61138.46,
+          60966.65
+        ]
+      }
+    },
+    "avg_daily_sales": {
+      "time_seconds": 0.0847,
+      "result": 4671.4
+    },
+    "filter_tehran_high_price": {
+      "time_seconds": 0.0116,
+      "result_count": 85016
+    },
+    "join_customer_data": {
+      "time_seconds": 0.0429,
+      "result_shape": [
+        400000,
+        12
+      ]
+    }
+  },
+  "total_time_seconds": 0.9121
+}

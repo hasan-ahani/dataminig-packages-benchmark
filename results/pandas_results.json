@@ -1,0 +1,77 @@
+{
+  "library": "Pandas",
+  "timestamp": "2026-05-09T20:20:18.681217",
+  "operations": {
+    "load_data": {
+      "time_seconds": 0.9997,
+      "memory_mb": 35.75
+    },
+    "calculate_total_price": {
+      "time_seconds": 0.0
+    },
+    "groupby_category": {
+      "time_seconds": 0.0436,
+      "result_sample": {
+        "category": {
+          "0": "Books",
+          "1": "Clothing",
+          "2": "Electronics",
+          "3": "Home",
+          "4": "Toys"
+        },
+        "total_price": {
+          "0": 85502975.85,
+          "1": 143389493.84,
+          "2": 171444259.64,
+          "3": 114113891.23,
+          "4": 57501177.15
+        }
+      }
+    },
+    "top_10_customers": {
+      "time_seconds": 0.0937,
+      "result": {
+        "customer_id": {
+          "0": 2038,
+          "1": 11552,
+          "2": 15301,
+          "3": 13342,
+          "4": 4894,
+          "5": 10016,
+          "6": 4159,
+          "7": 14811,
+          "8": 16807,
+          "9": 10820
+        },
+        "total_price": {
+          "0": 65985.96,
+          "1": 64057.020000000004,
+          "2": 63174.23,
+          "3": 62521.97,
+          "4": 62061.76,
+          "5": 61727.95,
+          "6": 61449.23,
+          "7": 61339.72,
+          "8": 61138.46,
+          "9": 60966.65
+        }
+      }
+    },
+    "avg_daily_sales": {
+      "time_seconds": 0.1151,
+      "result": 4671.4
+    },
+    "filter_tehran_high_price": {
+      "time_seconds": 0.0504,
+      "result_count": 85016
+    },
+    "join_customer_data": {
+      "time_seconds": 0.1399,
+      "result_shape": [
+        400000,
+        12
+      ]
+    }
+  },
+  "total_time_seconds": 1.4424
+}

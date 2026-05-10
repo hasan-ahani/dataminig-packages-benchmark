@@ -1,0 +1,4 @@
+Library,Total Time (s),Load Data,Calculate Total Price,Groupby Category,Top 10 Customers,Avg Daily Sales,Filter Tehran High Price,Join Customer Data,Speedup vs Pandas
+Pandas,1.4424,0.9997,0.0,0.0436,0.0937,0.1151,0.0504,0.1399,1.0
+Polars,0.9121,0.6588,0.0134,0.0292,0.0715,0.0847,0.0116,0.0429,1.5814055476373203
+Modin,23.5829,16.4546,1.7309,0.997,1.2554,1.9557,0.6495,0.5398,0.0611629612982288

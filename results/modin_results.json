@@ -1,0 +1,99 @@
+{
+  "library": "Modin",
+  "timestamp": "2026-05-09T20:52:29.106053",
+  "operations": {
+    "load_data": {
+      "time_seconds": 16.4546,
+      "memory_mb": 39.25
+    },
+    "calculate_total_price": {
+      "time_seconds": 1.7309
+    },
+    "groupby_category": {
+      "time_seconds": 0.997,
+      "result_sample": [
+        {
+          "category": "Books",
+          "total_price": 85502975.85
+        },
+        {
+          "category": "Clothing",
+          "total_price": 143389493.84
+        },
+        {
+          "category": "Electronics",
+          "total_price": 171444259.64
+        },
+        {
+          "category": "Home",
+          "total_price": 114113891.22999999
+        },
+        {
+          "category": "Toys",
+          "total_price": 57501177.15
+        }
+      ]
+    },
+    "top_10_customers": {
+      "time_seconds": 1.2554,
+      "result": [
+        {
+          "customer_id": 2038,
+          "total_price": 65985.96
+        },
+        {
+          "customer_id": 11552,
+          "total_price": 64057.02
+        },
+        {
+          "customer_id": 15301,
+          "total_price": 63174.229999999996
+        },
+        {
+          "customer_id": 13342,
+          "total_price": 62521.97
+        },
+        {
+          "customer_id": 4894,
+          "total_price": 62061.759999999995
+        },
+        {
+          "customer_id": 10016,
+          "total_price": 61727.950000000004
+        },
+        {
+          "customer_id": 4159,
+          "total_price": 61449.23
+        },
+        {
+          "customer_id": 14811,
+          "total_price": 61339.72
+        },
+        {
+          "customer_id": 16807,
+          "total_price": 61138.46000000001
+        },
+        {
+          "customer_id": 10820,
+          "total_price": 60966.649999999994
+        }
+      ]
+    },
+    "avg_daily_sales": {
+      "time_seconds": 1.9557,
+      "result": 4671.4
+    },
+    "filter_tehran_high_price": {
+      "time_seconds": 0.6495,
+      "result_count": 85016
+    },
+    "join_customer_data": {
+      "time_seconds": 0.5398,
+      "result_shape": [
+        400000,
+        12
+      ]
+    }
+  },
+  "total_time_seconds": 23.5829
+}
